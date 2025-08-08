@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.input {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #1f1f1f;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+}
+
+.input-file {
+  color: #ccc;
+  font-size: 0.875rem;
+}
+
+.comment-preview {
+  display: flex;
+  align-items: flex-start;
+  background-color: #121212;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 0.75rem;
+  max-width: 400px;
+  width: 100%;
+  border: 1px solid #333;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+
+.comment-content {
+  flex: 1;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.username {
+  color: #fff;
+}
+
+.time {
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+.dot {
+  color: #aaa;
+}
+
+.text {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+  color: #e5e5e5;
+  white-space: pre-wrap;
+}
+
+.likes {
+  font-size: 0.85rem;
+  color: #999;
+  margin-top: 0.4rem;
+}
+
+.download-btn {
+  margin-top: 1.5rem;
+  background-color: #ff0050;
+  padding: 0.7rem 1.5rem;
+  border-radius: 0.5rem;
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #e60045;
+}
